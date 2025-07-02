@@ -1,4 +1,4 @@
-# Simple Guide: Gerrit Basic Auth + Webhooks Setup
+# Simple Guide: Gerrit 2.13.12 Basic Auth + Webhooks Setup
 
 ## Overview
 This guide walks you through three simple tasks:
